@@ -15,6 +15,7 @@ Este repositório é um espaço dedicado ao estudo e prática da linguagem **C++
 - **Ponteiros**: Exemplos práticos e tutoriais sobre manipulação de memória.
 - **Big O**: Análise de complexidade (O(n), O(n²), etc.).
 - **Algoritmos**: Exercícios variados de lógica e estruturas.
+- **Matemática e E/S**: Prática com `cmath` (`abs`, `pow`) e entrada de dados com `cin`.
 
 ### 🛠️ Como Executar
 Para compilar qualquer um dos exercícios (ex: `Pointer1.cpp`):
@@ -36,6 +37,7 @@ This repository is a dedicated space for studying and practicing the **C++** lan
 - **Pointers**: Practical examples and tutorials on memory manipulation.
 - **Big O**: Complexity analysis (O(n), O(n²), etc.).
 - **Algorithms**: Various logic and structure exercises.
+- **Math and I/O**: Practice with `cmath` (`abs`, `pow`) and data input with `cin`.
 
 ### 🛠️ How to Run
 To compile any of the exercises (e.g., `Pointer1.cpp`):
